@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+<meta name="description" content="Demo di software gestionale sviluppato da The Citadel. Dati fittizi, colori e logo personalizzabili.">
+<title>Demo gestionale - The Citadel</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand">
+      <img id="logo" alt="" hidden>
+      <span id="mono" class="mono" aria-hidden="true"></span>
+      <span id="brandName"></span>
+    </div>
+    <label class="sector">Settore
+      <select id="sector"></select>
+    </label>
+    <nav id="nav" aria-label="Sezioni"></nav>
+    <a class="by" href="https://the-citadel-mainframe.github.io/citadel-website/index.html" target="_blank" rel="noopener">Sviluppato da The Citadel</a>
+  </aside>
+  <div class="content">
+    <header class="top">
+      <h1 id="title"></h1>
+      <span class="note">Demo: dati fittizi, salvati solo in questo browser</span>
+      <button id="customize" class="btn primary" type="button">Personalizza</button>
+    </header>
+    <main id="view"></main>
+  </div>
+</div>
+<dialog id="panel" class="panel" aria-labelledby="panelTitle"></dialog>
+<dialog id="editor" class="editor" aria-labelledby="editorTitle"></dialog>
+<div id="toast" role="status"></div>
+<div id="tip" class="tip" hidden></div>
+<noscript>La demo richiede JavaScript.</noscript>
+<script src="assets/data.js"></script>
+<script src="assets/theme.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
